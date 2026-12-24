@@ -1,0 +1,7 @@
+source_name,event_class
+Access View,view
+Login,login
+Login With PAT,pat_login
+Logout,logout
+Access Data Source,datasource_access
+Access Data Source Remotely,remote_datasource

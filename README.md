@@ -1,6 +1,3 @@
-# tableau-seatwise-ml
-Find unused Tableau licences and unusual activity from usage logs. Rules first, ML where it helps.
-
 # seatwise
 
 Find unused Tableau licences and unusual activity from usage logs, using simple rules first and machine learning only where it helps.

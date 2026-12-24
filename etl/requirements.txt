@@ -1,0 +1,6 @@
+pandas>=2.1
+numpy>=1.26
+pyarrow>=14
+mysql-connector-python>=8.2
+psycopg2-binary>=2.9
+tzdata
